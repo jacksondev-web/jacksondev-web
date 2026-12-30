@@ -19,21 +19,44 @@ Atendo empresas e empreendedores que querem presença profissional na internet.
 
 ### 🌟 Projetos em destaque
 
-| Projeto | Descrição | Link |
-|---|---|---|
-| 🧠 **Jackson IA** | Minha inteligência artificial — a cereja do bolo 🍒 | https://jacson-ia.vercel.app |
-| 🎨 **Portfólio** | Meu portfólio pessoal | https://jaxport.netlify.app |
-| 🏢 **PrimeWeb** | Empresa de criação de sites | https://prime-webio.vercel.app |
-| ☁️ **SJ Trust** | Plataforma para criar loja de produtos digitais | https://sjtrust.sjhosting.online |
-| 🖥️ **SJ Hosting** | Hospedagem de jogos e servidores | https://www.sjhosting.com.br |
-| 💪 **Exclusive Personal Studio** | Academia em Pará de Minas, máx. 4 alunos/professor | https://exclusivepersonalstudio.vercel.app |
-| 🍰 **Amor em Doce** | Doces artesanais com delivery em Montes Claros | https://amoremdoce.com.br |
-| 🍧 **Açaí Boca Roxa** | Cardápio digital com pedido pelo WhatsApp | https://acai-bocaroxa.netlify.app |
-| 🍽️ **L'Équilibre** | Restaurante de luxo, gastronomia sofisticada | https://l-equilibre.netlify.app |
-| 🔤 **ABC Divertido** | Alfabetização infantil com jogos e quiz | https://v0-alfabetizacao.vercel.app |
-| 🌭 **Mr Dog** | Delivery de lanches | https://mr-dog.netlify.app |
-| 👑 **Rei Dog** | Delivery (projeto desativado) | https://rei-dog.netlify.app |
-| 🏋️ **MR Academias** | Plataforma para academias | https://mracademias.vercel.app |
+### 🧠 [Jackson IA](https://jacson-ia.vercel.app)
+Inteligência artificial multifuncional para responder perguntas, auxiliar usuários e facilitar tarefas do dia a dia.
+
+### 🎨 [Portfólio](https://jaxport.netlify.app)
+Portfólio profissional para apresentar projetos, trabalhos, serviços e experiências.
+
+### 🏢 [PrimeWeb](https://prime-webio.vercel.app)
+Empresa especializada no desenvolvimento de sites modernos, profissionais e personalizados.
+
+### ☁️ [SJ Trust](https://sjtrust.sjhosting.online)
+Plataforma para criação, gerenciamento e comercialização de produtos digitais.
+
+### 🖥️ [SJ Hosting](https://www.sjhosting.com.br)
+Plataforma de hospedagem de jogos, servidores e serviços de infraestrutura online.
+
+### 💪 [Exclusive Personal Studio](https://exclusivepersonalstudio.vercel.app)
+Academia de treinamento personalizado, com acompanhamento profissional e atendimento exclusivo em Pará de Minas.
+
+### 🍰 [Amor em Doce](https://amoremdoce.com.br)
+Confeitaria artesanal especializada em doces, sobremesas e delivery em Montes Claros.
+
+### 🍧 [Açaí Boca Roxa](https://acai-bocaroxa.netlify.app)
+Cardápio digital de açaí com variedade de produtos e pedidos diretamente pelo WhatsApp.
+
+### 🍽️ [L'Équilibre](https://l-equilibre.netlify.app)
+Restaurante de luxo com gastronomia sofisticada e experiência gastronômica premium.
+
+### 🔤 [ABC Divertido](https://v0-alfabetizacao.vercel.app)
+Plataforma educativa infantil com jogos interativos, alfabetização, atividades e quizzes.
+
+### 🌭 [Mr Dog](https://mr-dog.netlify.app)
+Plataforma de delivery especializada em lanches e cachorros-quentes.
+
+### 👑 [Rei Dog](https://rei-dog.netlify.app)
+Projeto de delivery de lanches, atualmente desativado.
+
+### 🏋️ [MR Academias](https://mracademias.vercel.app)
+Plataforma digital para gerenciamento de academias, alunos, planos e atividades.
 
 ### 🛠️ Tecnologias
 HTML • CSS • JavaScript • TypeScript • React • Vercel • Netlify • Supabase
@@ -43,4 +66,6 @@ HTML • CSS • JavaScript • TypeScript • React • Vercel • Netlify • 
 🌐 Site: https://prime-webio.vercel.app
 
 ---
-💜 *Seu negócio merece um site profissional. Fala comigo!*
+### 👨‍💻 Feito por Jackson Gabriel
+💻 Desenvolvedor Web · 🏢 [PrimeWeb](https://prime-webio.vercel.app) · 📸 [@primewebio](https://www.instagram.com/primewebio/)
+⭐ Gostou do projeto? Deixe uma estrela!
