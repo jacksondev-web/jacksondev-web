@@ -18,45 +18,19 @@ Atendo empresas e empreendedores que querem presença profissional na internet.
 - 🤖 Inteligência artificial aplicada aos projetos
 
 ### 🌟 Projetos em destaque
-
-### 🧠 [Jackson IA](https://jacson-ia.vercel.app)
-Inteligência artificial multifuncional para responder perguntas, auxiliar usuários e facilitar tarefas do dia a dia.
-
-### 🎨 [Portfólio](https://jaxport.netlify.app)
-Portfólio profissional para apresentar projetos, trabalhos, serviços e experiências.
-
-### 🏢 [PrimeWeb](https://prime-webio.vercel.app)
-Empresa especializada no desenvolvimento de sites modernos, profissionais e personalizados.
-
-### ☁️ [SJ Trust](https://sjtrust.sjhosting.online)
-Plataforma para criação, gerenciamento e comercialização de produtos digitais.
-
-### 🖥️ [SJ Hosting](https://www.sjhosting.com.br)
-Plataforma de hospedagem de jogos, servidores e serviços de infraestrutura online.
-
-### 💪 [Exclusive Personal Studio](https://exclusivepersonalstudio.vercel.app)
-Academia de treinamento personalizado, com acompanhamento profissional e atendimento exclusivo em Pará de Minas.
-
-### 🍰 [Amor em Doce](https://amoremdoce.com.br)
-Confeitaria artesanal especializada em doces, sobremesas e delivery em Montes Claros.
-
-### 🍧 [Açaí Boca Roxa](https://acai-bocaroxa.netlify.app)
-Cardápio digital de açaí com variedade de produtos e pedidos diretamente pelo WhatsApp.
-
-### 🍽️ [L'Équilibre](https://l-equilibre.netlify.app)
-Restaurante de luxo com gastronomia sofisticada e experiência gastronômica premium.
-
-### 🔤 [ABC Divertido](https://v0-alfabetizacao.vercel.app)
-Plataforma educativa infantil com jogos interativos, alfabetização, atividades e quizzes.
-
-### 🌭 [Mr Dog](https://mr-dog.netlify.app)
-Plataforma de delivery especializada em lanches e cachorros-quentes.
-
-### 👑 [Rei Dog](https://rei-dog.netlify.app)
-Projeto de delivery de lanches, atualmente desativado.
-
-### 🏋️ [MR Academias](https://mracademias.vercel.app)
-Plataforma digital para gerenciamento de academias, alunos, planos e atividades.
+- 🧠 **[Jackson IA](https://jacson-ia.vercel.app)** — Inteligência artificial multifuncional
+- 🎨 **[Portfólio](https://jaxport.netlify.app)** — Portfólio profissional
+- 🏢 **[PrimeWeb](https://prime-webio.vercel.app)** — Criação de sites profissionais
+- ☁️ **[SJ Trust](https://sjtrust.sjhosting.online)** — Loja de produtos digitais
+- 🖥️ **[SJ Hosting](https://www.sjhosting.com.br)** — Hospedagem de jogos e servidores
+- 💪 **[Exclusive Personal Studio](https://exclusivepersonalstudio.vercel.app)** — Academia personalizada em Pará de Minas
+- 🍰 **[Amor em Doce](https://amoremdoce.com.br)** — Confeitaria artesanal com delivery
+- 🍧 **[Açaí Boca Roxa](https://acai-bocaroxa.netlify.app)** — Cardápio digital de açaí
+- 🍽️ **[L'Équilibre](https://l-equilibre.netlify.app)** — Restaurante de luxo
+- 🔤 **[ABC Divertido](https://v0-alfabetizacao.vercel.app)** — Alfabetização infantil com jogos
+- 🌭 **[Mr Dog](https://mr-dog.netlify.app)** — Delivery de lanches
+- 👑 **[Rei Dog](https://rei-dog.netlify.app)** — Delivery de lanches (desativado)
+- 🏋️ **[MR Academias](https://mracademias.vercel.app)** — Gestão de academias
 
 ### 🛠️ Tecnologias
 HTML • CSS • JavaScript • TypeScript • React • Vercel • Netlify • Supabase
