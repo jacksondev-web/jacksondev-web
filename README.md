@@ -36,6 +36,7 @@ Atendo empresas e empreendedores que querem presença profissional na internet.
 HTML • CSS • JavaScript • TypeScript • React • Vercel • Netlify • Supabase
 
 ### 📫 Vamos trabalhar juntos?
+📧 E-mail: jacksonxm0@gmail.com
 📸 Instagram: [@primewebio](https://www.instagram.com/primewebio/)
 🌐 Site: https://prime-webio.vercel.app
 
